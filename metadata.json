@@ -1,0 +1,6 @@
+{
+  "name": "RE:BUILD — Industrial Engineering R&D Platform",
+  "description": "AI-assisted Industrial Engineering R&D workstation for system decomposition, requirements traceability, architecture trade-offs, BOM costing, and engineering dossier generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
